@@ -1,0 +1,39 @@
+{
+  "name": "linkedin-carousel-pdf",
+  "version": "1.0.0",
+  "description": "Zero-dependency LinkedIn & Instagram carousel PDF generator: Canvas 2D slide renderer plus hand-rolled multi-page %PDF-1.4 JPEG (/DCTDecode) writer. No jsPDF, no pdf-lib.",
+  "type": "module",
+  "main": "./carousel-engine.js",
+  "exports": {
+    ".": "./carousel-engine.js"
+  },
+  "files": [
+    "carousel-engine.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "linkedin-carousel",
+    "linkedin-carousel-pdf",
+    "instagram-carousel-maker",
+    "canvas-to-multipage-pdf",
+    "zero-dependency",
+    "canvas-2d",
+    "pdf-writer",
+    "dctdecode"
+  ],
+  "license": "MIT",
+  "author": "applecore2002-sketch",
+  "homepage": "https://uselocafact.com/carousel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/applecore2002-sketch/linkedin-carousel-pdf.git"
+  },
+  "bugs": {
+    "url": "https://github.com/applecore2002-sketch/linkedin-carousel-pdf/issues"
+  },
+  "dependencies": {}
+}
